@@ -1,0 +1,5 @@
+
+netifaces==0.11.0
+
+# Python VXI11 library
+python-vxi11==0.9
