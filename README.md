@@ -14,7 +14,7 @@ RigolScreenshot is a Python GUI application intended to capture screenshots from
 
 As this application is pure Python, it _should_ work in Linux, Mac OS, and Windows*.
 
-*I do not play the Windows license game so I have never run it there. 
+*I do not play the Windows license game so I have never run it there.
 
 ## Usage
 
@@ -38,15 +38,15 @@ python rigolScreenshot.py
 
 When the application starts, it will automatically begin searching for devices on the network. A search can also be initiate using the `Search` button.
 
-<p align='center'><img src='../../../pyRigolScreenshot-assets/blob/main/RigolScreenshot_searching.png' alt='Searching for Device'></p>
+<p align='center'><img src='https://github.com/TortugaCarey/pyRigolScreenshot-assets/blob/main/RigolScreenshot_searching.png' alt='Searching for Device'></p>
 
 After the device search completes, the drop-down box next to the `Search` button will be populated with the discovered device(s). If a single device is discovered, it will be selected automatically. If multiple devices are discovered, use the drop-down box to select the desired device.
 
-<p align='center'><img src='../../../pyRigolScreenshot-assets/blob/main/RigolScreenshot_selected.png' alt='Device Selected'/></p>
+<p align='center'><img src='https://github.com/TortugaCarey/pyRigolScreenshot-assets/blob/main/RigolScreenshot_selected.png' alt='Device Selected'/></p>
 
 After a device is selected, use the `Grab` button to capture the current screen from the device. The screenshot will be displayed in the large center area of the application.
 
-<p align='center'><img src='../../../pyRigolScreenshot-assets/blob/main/RigolScreenshot_grab.png' alt='Grab'/></p>
+<p align='center'><img src='https://github.com/TortugaCarey/pyRigolScreenshot-assets/blob/main/RigolScreenshot_grab.png' alt='Grab'/></p>
 
 The screenshot can be saved as a PNG image using the `File->Save as...` menu option.
 
